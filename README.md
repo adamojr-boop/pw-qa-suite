@@ -1,5 +1,7 @@
 # Playwright E2E & API Automation Suite (pw-qa-suite)
 
+![Playwright Tests](https://github.com/adamojr-boop/pw-qa-suite/actions/workflows/playwright.yml/badge.svg)
+
 End-to-end UI and REST API test automation suite built with Playwright and TypeScript, structured around the Page Object Model (POM) pattern and integrated with GitHub Actions CI/CD.
 
 ## Tech Stack
